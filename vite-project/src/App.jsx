@@ -18,7 +18,7 @@ function App() {
     <div className={`app ${darkMode ? "dark" : ""}`}>
       {/* Header */}
       <header className="header">
-        <h1>My App</h1>
+        <h1>Hiralo</h1>
         <button
           className="dark-mode-btn"
           onClick={() => setDarkMode(!darkMode)}
