@@ -1,0 +1,166 @@
+/* App general */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter", sans-serif;
+  background: #f0f2f5;
+  transition: all 0.3s ease;
+}
+.app.dark {
+  background: #111;
+  color: #fff;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  background: #6a0fbf;
+  color: #fff;
+}
+
+.dark-mode-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: transparent;
+  border: 2px solid #fff;
+  cursor: pointer;
+}
+
+/* Contenedor centrado */
+.content {
+  margin-top: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Botones de variantes */
+.buttons {
+  display: flex;
+  gap: 12px;
+}
+.buttons button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 2px solid #6a0fbf;
+  background: #fff;
+  color: #6a0fbf;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.buttons button:hover {
+  background: #6a0fbf;
+  color: #fff;
+}
+.buttons button.active {
+  font-weight: bold;
+}
+
+/* LoginCard */
+.login-card {
+  width: 350px;
+  padding: 30px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  transition: all 0.4s ease;
+}
+.login-card h2 {
+  text-align: center;
+  font-size: 1.5rem;
+}
+.login-card input {
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+}
+.login-card button {
+  padding: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Features */
+.extra-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 800px;
+  width: 100%;
+  margin-top: 40px;
+}
+.feature-card {
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* MediumStyle Features */
+.extra-content.medium-style .feature-card {
+  background: #fff;
+  color: #000;
+  border: 1px solid #e0e0e0;
+}
+.extra-content.medium-style .feature-card:hover {
+  background: #333;
+  color: #fff;
+}
+
+/* SlackStyle Features */
+.extra-content.slack-style .feature-card {
+  background: #fff;
+  color: #000;
+  border: 1px solid #e0e0e0;
+}
+.extra-content.slack-style .feature-card:hover {
+  background: #e6e6e6;
+}
+
+/* AppleStyle Features */
+.extra-content.apple-style .feature-card {
+  background: #f9f9f9;
+  color: #111;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.extra-content.apple-style .feature-card:hover {
+  background: #fff;
+  border-color: #111;
+}
+
+/* Accessible (GOV.UK) Features */
+.login-card.accessible input:focus {
+  outline: 3px solid #005ea5;
+  outline-offset: 2px;
+}
+.login-card.accessible button:focus {
+  outline: 3px solid #ffbf47;
+  outline-offset: 2px;
+}
+.login-card.accessible button:hover {
+  background-color: #003078;
+}
+.extra-content.accessible .feature-card {
+  background: #ffffff;
+  color: #0b0c0c;
+  border: 2px solid #0b0c0c;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+}
+.extra-content.accessible .feature-card:hover {
+  background: #e6f0fa;
+  border-color: #005ea5;
+}
